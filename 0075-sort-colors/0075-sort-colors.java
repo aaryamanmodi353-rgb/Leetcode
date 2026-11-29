@@ -1,13 +1,17 @@
 class Solution {
 
+    public void swap(int nums[], int start, int end){
 
-    public void swap(int nums[], int x, int y){
-        
-        int temp = nums[x];
-        nums[x] = nums[y];
-        nums[y] = temp;
+        while(start <= end){
 
-        return;
+            int temp = nums[end];
+            nums[end] = nums[start];
+            nums[start] = temp;
+
+            start++;
+            end--;
+           
+        }
     }
     public void sortColors(int[] nums) {
 
@@ -16,12 +20,13 @@ class Solution {
         int high = nums.length - 1;
 
         while(mid <= high){
-
+            
             if(nums[mid] == 0){
+
                 if(low == mid){
-                low++;
-                mid++;
-                continue;
+                    low++;
+                    mid++;
+                    continue;
                 }
                 else{
                     swap(nums, low, mid);
@@ -29,6 +34,8 @@ class Solution {
                     mid++;
                     continue;
                 }
+
+                
             }
 
             if(nums[mid] == 1){
@@ -41,13 +48,7 @@ class Solution {
                 high--;
                 continue;
             }
-
-
-            
         }
-
-        
-    
         
     }
 }
