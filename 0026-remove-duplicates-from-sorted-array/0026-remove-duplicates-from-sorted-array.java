@@ -10,17 +10,16 @@ class Solution {
         while(right < nums.length){
 
             if(nums[left] != nums[right]){
-
                 left = right;
+
+                nums[m++] = nums[left];
                 count++;
-                nums[m++] = nums[right];
             }
 
             right++;
         }
 
         return count;
-    
-
+        
     }
 }
