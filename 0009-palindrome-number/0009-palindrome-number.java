@@ -1,29 +1,23 @@
 class Solution {
     public boolean isPalindrome(int x) {
 
+        int nums = x;
+
         if(x < 0){
             return false;
         }
 
         int sum = 0;
 
-        int num = x;
+        while(nums != 0){
 
-        while(num != 0){
-
-            int temp = num % 10;
-            sum = sum * 10 + temp;
-            num /= 10;
+            int temp = nums % 10;
+            sum =   sum * 10  + temp;
+            nums /= 10;
 
         }
 
-        if(sum != x){
-            return false;
-        }
-
-        return true;
-      
-
+        return sum == x;
         
     }
 }
