@@ -15,6 +15,7 @@ Here i upload the solved questions on leetcode
 | [0242-valid-anagram](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [3498-reverse-degree-of-a-string](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -421,4 +422,8 @@ Here i upload the solved questions on leetcode
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Simulation
+|  |
+| ------- |
+| [3498-reverse-degree-of-a-string](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 <!---LeetCode Topics End-->
