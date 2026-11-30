@@ -8,6 +8,7 @@ Here i upload the solved questions on leetcode
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0125-valid-palindrome) |
@@ -256,6 +257,7 @@ Here i upload the solved questions on leetcode
 | ------- |
 | [0001-two-sum](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0141-linked-list-cycle) |
@@ -346,6 +348,7 @@ Here i upload the solved questions on leetcode
 | [0002-add-two-numbers](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0202-happy-number) |
