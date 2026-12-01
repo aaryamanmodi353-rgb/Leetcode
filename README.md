@@ -21,6 +21,7 @@ Here i upload the solved questions on leetcode
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -39,6 +40,7 @@ Here i upload the solved questions on leetcode
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -151,6 +153,7 @@ Here i upload the solved questions on leetcode
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0053-maximum-subarray) |
@@ -287,6 +290,7 @@ Here i upload the solved questions on leetcode
 | [0018-4sum](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0125-valid-palindrome) |
@@ -443,4 +447,8 @@ Here i upload the solved questions on leetcode
 |  |
 | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
