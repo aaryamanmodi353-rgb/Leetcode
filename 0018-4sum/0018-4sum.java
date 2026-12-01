@@ -19,19 +19,19 @@ class Solution {
 
         int i = 0;
         for(i = 0; i < nums.length; i++){
-            
+
             if(i > 0 && nums[i] == nums[i - 1]){
                 continue;
             }
             
             for(int j = i + 1; j < nums.length; j++){
-                
+
                 if(j > i + 1 && nums[j] == nums[j - 1]){
                     continue;
-                } 
-
+                }
+                
                 else{
-
+                    
                     int left = j + 1;
                     int right = nums.length - 1;
 
@@ -40,7 +40,9 @@ class Solution {
                         long curr = (long)nums[i] + nums[j] + nums[left] + nums[right];
 
                         if(curr == target){
-                            List<Integer> lst = addList(nums, i, j, left, right);
+
+                            List<Integer> lst = addList(nums, i, j , left, right);
+
                             res.add(lst);
 
                             left++;
@@ -54,17 +56,17 @@ class Solution {
                                 right--;
                             }
 
+                            
+                            
                         }
 
                         else if(curr < target){
                             left++;
                         }
-
+                        
                         else{
                             right--;
                         }
-                        
-
                     }
                 }
             }
