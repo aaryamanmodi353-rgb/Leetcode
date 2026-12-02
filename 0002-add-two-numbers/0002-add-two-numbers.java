@@ -27,20 +27,16 @@ class Solution {
 
         while(l1 != null || l2 != null || carry != 0){
 
-           sum = carry;
+            sum = carry;
 
             if(l1 != null){
-
                 sum += l1.val;
                 l1 = l1.next;
-
             }
 
             if(l2 != null){
-
                 sum += l2.val;
                 l2 = l2.next;
-
             }
 
             ListNode node = new ListNode(sum % 10);
@@ -50,8 +46,8 @@ class Solution {
             carry = sum / 10;
 
 
-            
         }
+
 
         return res.next;
         
