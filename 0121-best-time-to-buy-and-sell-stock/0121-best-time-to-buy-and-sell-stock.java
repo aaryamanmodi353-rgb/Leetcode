@@ -17,46 +17,39 @@ class Solution {
         }
 
         if(k == 2){
-            
+
             int buystocks = buyandsellStocks(prices, i + 1, n, k - 1, dp) - prices[i];
-            int nottobuystocks = buyandsellStocks(prices, i + 1, n, k, dp);
+            int notbuystocks = buyandsellStocks(prices, i + 1, n, k, dp);
 
-            return dp[i][k] = Math.max(buystocks, nottobuystocks);
-
+            return dp[i][k] = Math.max(buystocks, notbuystocks);
         }
 
         else{
 
-            int sellStocks = buyandsellStocks(prices, i + 1, n, k - 1, dp) + prices[i];
-            int nottosellstocks = buyandsellStocks(prices, i + 1, n, k , dp);
-            return dp[i][k] = Math.max(sellStocks, nottosellstocks);
-         
-    
+            int sellstocks = buyandsellStocks(prices, i + 1, n, k - 1, dp)  + prices[i];
 
+            int notsellstocks = buyandsellStocks(prices, i + 1, n, k, dp);
+
+            return dp[i][k] = Math.max(sellstocks, notsellstocks);
         }
-        
-
-
     }
+
     public int maxProfit(int[] prices) {
 
-        int n = prices.length;
+        int n = prices.length; 
 
         int k = 2;
 
-    
-
         dp = new int[n + 1][k + 1];
 
-     for(int row[] : dp){
+        for(int row[] : dp){
 
-        Arrays.fill(row, -1);
-     }
-        
+            Arrays.fill(row, -1);
+
+        }
 
         return buyandsellStocks(prices, 0, n, k, dp);
 
-    
         
     }
 }
