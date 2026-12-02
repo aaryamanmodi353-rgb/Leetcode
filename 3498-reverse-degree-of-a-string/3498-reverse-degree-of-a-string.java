@@ -3,18 +3,20 @@ class Solution {
 
         int sum = 0;
 
+
         int i = 0;
         for(i = 0; i < s.length(); i++){
 
-            int temp =  'z' - s.charAt(i) + 1;
-            int product = temp * (i + 1);
+          int temp = 'z' - s.charAt(i) + 1;
+          int product = temp * (i + 1);
+
+          sum += product;
 
 
-            sum  += product;
-            
         }
-
+        
         return sum;
+
         
     }
 }
