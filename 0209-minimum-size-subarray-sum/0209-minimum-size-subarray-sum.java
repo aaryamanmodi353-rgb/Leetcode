@@ -4,27 +4,33 @@ class Solution {
         int left = 0;
         int right = 0;
 
-        int maxLen = Integer.MAX_VALUE;
         int sum = 0;
+        int maxSum = Integer.MAX_VALUE;
+
 
         while(right < nums.length){
-            
+
             sum += nums[right];
-            
+            right++;
+
             while(sum >= target){
-                maxLen = Math.min(right - left + 1, maxLen);
+                maxSum = Math.min(right - left, maxSum);
                 sum -= nums[left];
                 left++;
+               
             }
 
-            right++;
+         
+            
         }
 
-        if(maxLen == Integer.MAX_VALUE){
+        if(maxSum == Integer.MAX_VALUE){
+
             return 0;
+
         }
 
-        return maxLen;
+        return maxSum;
         
     }
 }
