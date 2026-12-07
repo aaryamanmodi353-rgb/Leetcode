@@ -5,7 +5,7 @@ class Solution {
         int right = 0;
 
         int sum = 0;
-        int maxSum = Integer.MAX_VALUE;
+        int len = Integer.MAX_VALUE;
 
 
         while(right < nums.length){
@@ -14,7 +14,7 @@ class Solution {
             right++;
 
             while(sum >= target){
-                maxSum = Math.min(right - left, maxSum);
+                len = Math.min(right - left, len);
                 sum -= nums[left];
                 left++;
                
@@ -24,13 +24,13 @@ class Solution {
             
         }
 
-        if(maxSum == Integer.MAX_VALUE){
+        if(len == Integer.MAX_VALUE){
 
             return 0;
 
         }
 
-        return maxSum;
+        return len;
         
     }
 }
