@@ -9,7 +9,7 @@ class Solution {
 
             if(ch == '(' || ch == '{' || ch == '['){
                 stk.push(ch);
-                continue;
+                
             }
 
             else{
