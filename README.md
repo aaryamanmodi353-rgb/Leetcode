@@ -175,6 +175,7 @@ Here i upload the solved questions on leetcode
 | [0200-number-of-islands](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0525-contiguous-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0525-contiguous-array) |
@@ -242,6 +243,7 @@ Here i upload the solved questions on leetcode
 | [0209-minimum-size-subarray-sum](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -273,6 +275,7 @@ Here i upload the solved questions on leetcode
 | [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -365,6 +368,7 @@ Here i upload the solved questions on leetcode
 | [0066-plus-one](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -397,6 +401,7 @@ Here i upload the solved questions on leetcode
 | [0179-largest-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2271-maximum-white-tiles-covered-by-a-carpet](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/2271-maximum-white-tiles-covered-by-a-carpet) |
 ## Prefix Sum
@@ -444,6 +449,7 @@ Here i upload the solved questions on leetcode
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
