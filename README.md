@@ -169,6 +169,7 @@ Here i upload the solved questions on leetcode
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0200-number-of-islands) |
@@ -269,6 +270,7 @@ Here i upload the solved questions on leetcode
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -313,6 +315,7 @@ Here i upload the solved questions on leetcode
 | [0053-maximum-subarray](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Union-Find
 |  |
@@ -390,6 +393,7 @@ Here i upload the solved questions on leetcode
 | [0056-merge-intervals](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0242-valid-anagram) |
@@ -457,4 +461,12 @@ Here i upload the solved questions on leetcode
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aaryamanmodi353-rgb/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
