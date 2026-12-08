@@ -17,14 +17,18 @@ class Solution {
                     stk.pop();
 
                 }
-                if(!stk.isEmpty() && ch == '}' && stk.peek() == '{'){
+                else if(!stk.isEmpty() && ch == '}' && stk.peek() == '{'){
                     stk.pop();
                     
                 }
-                if(!stk.isEmpty() && ch == ']' && stk.peek() == '['){
+               else if(!stk.isEmpty() && ch == ']' && stk.peek() == '['){
                     stk.pop();
                     
                 }
+                else{
+                    return false;
+                }
+
             }
 
            
