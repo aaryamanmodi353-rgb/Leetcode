@@ -5,9 +5,7 @@ class Solution {
         if(m > n){
             return;
         }
-        else{
-            nums1[m] = nums2[n - 1];
-        }
+      
 
        
 
@@ -33,6 +31,12 @@ class Solution {
 
             }
         }
+
+        while(right >= 0){
+            nums1[m] = nums2[right];
+            right--;
+        }
+
         
     }
 }
