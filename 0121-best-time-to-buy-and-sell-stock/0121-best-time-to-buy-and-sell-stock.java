@@ -1,8 +1,9 @@
 class Solution {
 
+
     int dp[][];
 
-    public int buyandsellStocks(int prices[], int i, int n, int k, int dp[][]){
+    public int buyandsellStocks(int prices[], int i , int n, int k, int dp[][]){
 
         if(i == n){
             return 0;
@@ -14,24 +15,28 @@ class Solution {
 
         if(dp[i][k] != -1){
             return dp[i][k];
+
         }
 
         if(k == 2){
 
-            int buystocks = buyandsellStocks(prices, i + 1, n, k - 1, dp) - prices[i];
-            int notbuystocks = buyandsellStocks(prices, i + 1, n, k, dp);
+            int buyStocks = buyandsellStocks(prices, i + 1, n, k - 1, dp) - prices[i];
+            int notbuyStocks = buyandsellStocks(prices, i + 1, n, k, dp);
 
-            return dp[i][k] = Math.max(buystocks, notbuystocks);
+            return dp[i][k] = Math.max(buyStocks, notbuyStocks);
+
         }
 
         else{
 
-            int sellstocks = buyandsellStocks(prices, i + 1, n, k - 1, dp)  + prices[i];
+            int sellStocks = buyandsellStocks(prices, i + 1, n, k - 1, dp) + prices[i];
+            int notsellStocks = buyandsellStocks(prices, i + 1, n, k, dp);
 
-            int notsellstocks = buyandsellStocks(prices, i + 1, n, k, dp);
+            return dp[i][k] = Math.max(sellStocks, notsellStocks);
 
-            return dp[i][k] = Math.max(sellstocks, notsellstocks);
         }
+    
+
     }
 
     public int maxProfit(int[] prices) {
@@ -49,6 +54,10 @@ class Solution {
         }
 
         return buyandsellStocks(prices, 0, n, k, dp);
+
+        
+
+
 
         
     }
