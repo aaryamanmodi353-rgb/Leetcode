@@ -3,8 +3,9 @@ class Solution {
 
         HashMap<Integer, Integer> hmap = new HashMap<>();
 
+
         int i = 0;
-        for(i = 0; i < nums.length; i++){
+        for(i = 0;i < nums.length; i++){
 
             int sum = target - nums[i];
 
@@ -13,10 +14,11 @@ class Solution {
             }
 
             hmap.put(nums[i], i);
-
         }
 
+
         return new int[]{-1, -1};
+        
         
     }
 }
