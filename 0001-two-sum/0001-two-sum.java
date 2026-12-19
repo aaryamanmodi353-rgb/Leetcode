@@ -5,12 +5,12 @@ class Solution {
 
 
         int i = 0;
-        for(i = 0;i < nums.length; i++){
+        for(i = 0; i < nums.length; i++){
 
             int sum = target - nums[i];
 
             if(hmap.containsKey(sum)){
-                return new int[]{i, hmap.get(sum)};
+                 return new int[]{i, hmap.get(sum)};
             }
 
             hmap.put(nums[i], i);
