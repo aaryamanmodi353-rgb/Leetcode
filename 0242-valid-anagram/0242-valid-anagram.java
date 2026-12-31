@@ -1,45 +1,28 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
 
-        HashMap<Character, Integer> hmap = new HashMap<>();
-
-        if(s.length() != t.length()){
-
-            return false;
-        }
+        int freq[] = new int[26];
 
         int i = 0;
         for(i = 0; i < s.length(); i++){
+            char ch = s.charAt(i);
+            freq[ch - 'a']++;
 
-            hmap.put(s.charAt(i), hmap.getOrDefault(s.charAt(i), 0) + 1);
-            
         }
 
         for(i = 0; i < t.length(); i++){
+            char ch = t.charAt(i);
+            freq[ch - 'a']--;
+        }
 
-            if(!hmap.containsKey(t.charAt(i))){
+        
+
+        for(i = 0; i < freq.length; i++){
+            if(freq[i] != 0){
                 return false;
-            }
-
-            else{
-
-                int val = hmap.get(t.charAt(i));
-
-                val--;
-
-                if(val == 0){
-                    hmap.remove(t.charAt(i));
-
-                }
-
-                else{
-
-                    hmap.put(t.charAt(i), val);
-                }
             }
         }
 
         return true;
-        
     }
 }
